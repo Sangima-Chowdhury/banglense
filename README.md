@@ -2,7 +2,7 @@
 
 **Photograph an official UK letter. Understand it in plain Bangla.**
 
-Live → [banglense.onrender.com](https://banglense.onrender.com)
+Live → [banglense.skcbuilds.uk](https://banglense.skcbuilds.uk)
 
 ---
 
