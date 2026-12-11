@@ -61,6 +61,9 @@ Everything around them is explained in plain Bangladeshi Bangla.
 
 ---
 
+## Privacy
+Letter images are processed in memory only and are never saved to disk or a database.
+
 ## Deployment
 
 **Render** → [banglense.onrender.com](https://banglense.onrender.com) — primary live URL
